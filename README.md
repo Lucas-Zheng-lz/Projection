@@ -29,7 +29,7 @@ Hello! Today's Advent Project feels a little rushed; well, it kind of is. I have
   <img width="160" height="160" alt="Boba" src="https://github.com/user-attachments/assets/aad1c702-d59b-492a-aab5-255b7c727bcf" />
 </p>
 
-A bit rushed because I don't have as much time.
+A bit rushed because I don't have as much time. The project's color palette was mostly color picked from previous artworks.
 
 ## Demo
 Try my project!:  
