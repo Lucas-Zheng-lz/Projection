@@ -8,11 +8,47 @@
 </head>
 <body>
     <div class="stage">
-    <div class="drawer" id="book-drawer"><p>a note for you</p></div>
-    <div class="drawer" id="drawing-drawer"><p>a drawing</p></div>
-    <div class="drawer" id="boba-drawer"><p>a special place</p></div>
-    <div class="drawer" id="project-drawer"><p>a list</p></div>
-    <div class="drawer" id="song-drawer"><p>our song</p></div>
+    <div class="drawer" id="book-drawer">
+        <div class="pull" id="pull-top"></div>
+        <div class="horizontalbooks">
+            <img src="./images/Witchhatatelier.webp" alt="Witch Hat Atelier">
+            <img src="./images/Haikyuu.jpg" alt="Haikyuu">
+        </div>
+        <p> These are some nice and cool books :D</p>
+    </div>
+    <div class="drawer" id="drawing-drawer">
+        <div class="pull" id="pull-left"></div>
+        <p>Here is my favorite drawing that I made for HackClub Advent</p>
+        <img class="banner-box" src="./artAssets/HackClub Melody Banner.png" alt="Melody Banner">
+    </div>
+    <div class="drawer" id="boba-drawer">
+        <p>Heres my Favorite Types of Boba!</p>
+        <ol>
+            <li>Passion Fruit Tea. I'm a certified Connoisseur</li>
+            <li>Vietnamese Coffe. Idk if this counts</li>
+            <li>Brown Sugar</li>
+            <li>Matcha</li>
+            <li>Thai Tea</li>
+        </ol>
+    </div>
+    <div class="drawer" id="project-drawer">
+        <div class="pull" id="pull-right"></div>
+        <p>Here are the Advent Projects I've worked on! Click on the images.</p>
+        <div class="project-links">
+            <a href="https://github.com/Lucas-Zheng-lz/MochorCard" target="_blank" rel="noopener noreferrer">
+                <img src="./artAssets/Orpheus Normal.png" alt="Project 1">
+            </a>
+            <a href="https://github.com/Lucas-Zheng-lz/MelodyBot" target="_blank" rel="noopener noreferrer">
+                <img src="./artAssets/MusicdsikMelody.png" alt="Project 2">
+        </a>
+        </div>
+    </div>
+    <div class="drawer" id="song-drawer">
+        <div class="pull" id="pull-bottom"></div>
+        <p>A Song From One of My Favorite Artists</p>
+        <p>Melody Approves</p>
+        <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6KEXEUvvyXjz8CyvvuIRtI?utm_source=generator&si=0c342494b72e4d55" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
 
     <div class="desk">
         <div class="object" id="book"></div>
