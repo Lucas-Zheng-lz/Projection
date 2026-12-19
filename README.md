@@ -8,7 +8,7 @@ Projection is a website with a cool desk, which contains interactive features th
 
 ## Knowledge gained
 
-Despite knowing some HTML, CSS, and JavaScript prior to doing this project (following The Odin Project), I still learned quite a bit. I learned how to use CSS to layer objects; I was not aware of the z-index. I also learned how to import custom fonts using .ttf file. Additionally, background-images and linear gradients were kind of new to me; I learned to better utilize them through this project. I already knew how to use flexbox prior, but this project helped me jog my memory. I learned a lot more about JavaScript; Day 4 combined with Day 5 gave me a lot more confidence in programming with JavaScript, setting up functions, using conditions, loops, etc. Lastly, I learned to utilize dynamic classes to create smooth animations (opening and closing drawers).
+Despite knowing some HTML, CSS, and JavaScript prior to doing this project (following The Odin Project), I still learned quite a bit. I learned how to use CSS to layer objects; I was not aware of the z-index. I also learned how to import custom fonts using a .ttf file. Additionally, background-images and linear gradients were kind of new to me; I learned to better utilize them through this project. I already knew how to use Flexbox prior, but this project helped me jog my memory. I learned a lot more about JavaScript; Day 4 combined with Day 5 gave me a lot more confidence in programming with JavaScript, setting up functions, using conditions, loops, etc. Lastly, I learned to utilize dynamic classes to create smooth animations (opening and closing drawers).
 **Summary**
  - **CSS Positioning & Layering**
  - **Custom Fonts & Textures**
@@ -29,11 +29,11 @@ Hello! Today's Advent Project feels a little rushed; well, it kind of is. I have
   <img width="160" height="160" alt="Boba" src="https://github.com/user-attachments/assets/aad1c702-d59b-492a-aab5-255b7c727bcf" />
 </p>
 
-A bit rushed because I don't have as much time. The project's color palette was mostly color picked from previous artworks.
+A bit rushed because I don't have as much time. The project's color palette was mostly color-picked from previous artworks.
 
 ## Demo
 Try my project!:  
-**[Join the channel on Slack](https://lucas-zheng-lz.github.io/Projection/)**
+**[Github Webpage](https://lucas-zheng-lz.github.io/Projection/)**
 
 ## Built With
 - **Structure:** HTML5
