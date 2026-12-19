@@ -37,8 +37,8 @@ body {
 
 .magnifying-glass {
     position: absolute;
-    top: 0;
-    left: 0;
+    top: -10px;
+    left: -10px;
     width: 100px;
     height: 100px;
     background-color: rgba(173, 216, 230, 0.35);
@@ -66,37 +66,42 @@ body {
     position: absolute;
     width: 80px;
     height: 80px;
-    background-image: url("Star.png");
-    background-size: 300px;
     background-repeat: no-repeat;
     background-position: center;
+    background-size: 40px;
+    transition: background-size 0.3s;
+}
+
+.object.big {
+    background-size: 80px;
 }
 
 #book {
     top: 50px; /*adjust*/
     left: 60px;
+    background-image: url("./artAssets/WitchHatAtelier.png");
 }
 
 #drawing {
     top: 430px;
     left: 60px; /*adjust */
+    background-image: url("./artAssets/Paper.png");
 }
 
 #boba {
     top: 210px;
     left: 400px; /*adjust both */
+    background-image: url("./artAssets/Boba.png");
 }
 
 #project {
     top: 50px; /*adjust */
     left: 740px;
+    background-image: url("./artAssets/laptop.png");
 }
 
 #song {
     top: 430px;
     left: 740px;
+    background-image: url("./artAssets/Piano.png");
 }
-
-140
-
-160 left
