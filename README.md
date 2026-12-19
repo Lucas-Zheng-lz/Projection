@@ -9,6 +9,7 @@ Projection is a website with a cool desk, which contains interactive features th
 ## Knowledge gained
 
 Despite knowing some HTML, CSS, and JavaScript prior to doing this project (following The Odin Project), I still learned quite a bit. I learned how to use CSS to layer objects; I was not aware of the z-index. I also learned how to import custom fonts using a .ttf file. Additionally, background-images and linear gradients were kind of new to me; I learned to better utilize them through this project. I already knew how to use Flexbox prior, but this project helped me jog my memory. I learned a lot more about JavaScript; Day 4 combined with Day 5 gave me a lot more confidence in programming with JavaScript, setting up functions, using conditions, loops, etc. Lastly, I learned to utilize dynamic classes to create smooth animations (opening and closing drawers).
+
 **Summary**
  - **CSS Positioning & Layering**
  - **Custom Fonts & Textures**
